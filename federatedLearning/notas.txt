@@ -2,7 +2,7 @@ Tabela Comparativa:
 
 Rounds -> 100
 Número de Hospitais -> 3
-Alpha -> 0.5
+Alpha -> 0.5 
 ___________________________________
      | FedAvg | FedProx | FedAdam |
 Acc  | 0.70   | 0.67    | 0.65    |
@@ -15,3 +15,39 @@ AUC  | 0.97   | 0.97    | 0.97    |
 teste 9 -> FedAdam
 teste 10 -> FedAvg
 teste 11 -> FedProx
+
+
+FedAvg (Ganho depois da rodada 70)
+Loss      : -0,0309
+Accuracy  : 0,0111
+Precision : 0,0084
+Recall    : 0,0055
+F1 Score  : 0,0089
+AUC       : 0,0009
+
+FedProx (Ganho depois da rodada 70)
+Loss      : -0,0133
+Accuracy  : 0,0056
+Precision : 0,0033
+Recall    : 0,0056
+F1 Score  : 0,005
+AUC       : 0,0014
+
+FedAdam (Ganho depois da rodada 70)
+Loss      : -0,0706
+Accuracy  : 0,0246
+Precision : 0,0175
+Recall    : 0,0156
+F1 Score  : 0,0219
+AUC       : 0,0033
+
+
+FedAdam
+_________________________
+Round| 100    | 150     |
+Acc  | 0.65   | 0.67    |
+Prec | 0.63   | 0.65    |
+Rec  | 0.78   | 0.79    |
+F1   | 0.67   | 0.69    |
+Loss | 0.92   | 0.88    |
+AUC  | 0.97   | 0.97    |

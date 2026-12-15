@@ -20,12 +20,12 @@ LEARNING_RATE = 0.001
 
 # Federated Learning defined values
 NUMBER_HOSPITALS = 3
-NUMBER_ROUNDS = 100
+NUMBER_ROUNDS = 150
 
 # 1 -> FedAvg
 # 2 -> FedProx
 # 3 -> FedAdam (FedOpt)
-AGGREGATION_METHOD = 2
+AGGREGATION_METHOD = 3
 
 # To FedProx
 MU_PROXIMAL = 0.01
